@@ -1,0 +1,823 @@
+create new app ok and dploy it on vercel 
+
+SEPARATE MASTER PROMPT — OFFICIAL PINE HILLS BSN ENTRY TEST PDF EXTRACTION, TYPOGRAPHY & EXAMINATION QUALITY ASSURANCE
+
+You must complete a dedicated examination-content verification and testing-quality task for the Pine Hills Institute of Nursing & Allied Health Sciences, Abbottabad, BSN Entry Test 2026 application.
+
+1. DOWNLOAD AND INSPECT THE ORIGINAL PDF
+
+Download the original examination PDF from this Wormhole link:
+
+https://wormhole.app/8KNpZX#WQ_nBnAcDpcmHHJ-UNBBdg
+
+The file may require the link's decryption key or manual access through a browser. Open the link, retrieve the original PDF, and save it inside the existing project in an appropriate private source-assets directory.
+
+If you cannot download it automatically, do not pretend you downloaded it. Report the exact access limitation and request the file directly.
+
+Inspect every page of the downloaded PDF, including the final examiner answer-key page. Compare it with any examination PDF already present in the project. If they differ, identify the differences and use the institution's confirmed authoritative version. Do not silently merge different versions.
+
+2. PRESERVE EVERY MCQ EXACTLY
+
+The original PDF is the authoritative source for the questions, options, numbering, order, section distribution, examination instructions, and correct answers.
+
+Your responsibility is to digitize and implement the original examination faithfully, not to rewrite it.
+
+Mandatory requirements:
+
+- Preserve all 100 MCQs.
+- Preserve every question's exact wording, punctuation, spelling, and numbering.
+- Preserve every answer option and its original A, B, C, or D label.
+- Preserve the original question sequence.
+- Preserve the four sections and their exact mark allocations.
+- Preserve the original examination instructions.
+- Preserve the original correct answers using the examiner's answer key.
+- Do not generate new questions or replace existing questions.
+- Do not paraphrase questions or options to make them sound better.
+- Do not silently correct, improve, or reinterpret the original material.
+- Do not use AI to invent missing text or infer unclear answer-key entries.
+- If a page contains unclear text, inspect the original page image and flag unresolved discrepancies.
+
+The examination has 100 questions, 100 marks, and a 90-minute duration. The section distribution is Biology (50), English (30), Chemistry (10), and Logical Reasoning (10), subject to verification against the authoritative PDF.
+
+The content must remain unchanged even while the visual presentation and technical quality are improved.
+
+3. CREATE A VERIFIED STRUCTURED QUESTION BANK
+
+Store the extracted questions in a clean, maintainable, structured format compatible with the existing application and database.
+
+Each question must have:
+
+- A stable question ID.
+- The original question number.
+- The correct section.
+- The exact original question text.
+- Four options with their original labels and wording.
+- The verified correct-answer reference in a protected server-side structure.
+- The assigned marks.
+- An examination version identifier.
+
+Build an automated verification mechanism that compares the structured question bank against the source PDF wherever practical.
+
+Verify:
+
+1. Exactly 100 questions exist.
+2. Every question number from 1 through 100 appears exactly once.
+3. No question or option is missing.
+4. No duplicate questions have been introduced accidentally.
+5. The section boundaries and mark allocations are correct.
+6. Every question has the intended four options.
+7. The answer key contains exactly one verified answer per question.
+8. Every answer matches the source answer key.
+9. The total available marks equal 100.
+10. No confidential answers are exposed to candidates.
+
+Keep the source PDF available to authorized administrators for audit purposes. Do not make the confidential examiner's answer key publicly downloadable.
+
+4. PROFESSIONAL TYPOGRAPHY AND FONT SYSTEM
+
+Typography must be exceptionally clean, modern, and academically prestigious.
+
+Create a consistent typography system appropriate for an elite university-level examination platform.
+
+Requirements:
+
+- Use highly legible, professional fonts.
+- Choose a refined heading font and an exceptionally readable body font, with a restrained and consistent hierarchy.
+- Use appropriate font weights, line heights, letter spacing, and paragraph spacing.
+- Make questions and answer options easy to scan under examination conditions.
+- Use a consistent typographic scale across the landing page, instructions, examination screen, candidate dashboard, and result documents.
+- Ensure all letters, punctuation, mathematical symbols, degree symbols, and other characters render correctly.
+- Ensure font files load reliably in production.
+- Use sensible fallback fonts if the primary font cannot load.
+- Avoid unnecessarily small text, decorative fonts, excessive uppercase text, and inconsistent sizing.
+- Ensure question text wraps naturally without clipping or overlapping options.
+- Make the examination comfortable to read on mobile phones, tablets, and desktops.
+
+Use fonts with suitable licenses and reliable web delivery. Prefer locally hosted font files or a dependable existing font setup when appropriate.
+
+Recommended typography hierarchy
+
+- Institutional name: refined and authoritative.
+- Main examination title: prominent, clear, and restrained.
+- Section titles: distinct and consistent.
+- Question numbers: clearly identifiable.
+- Question text: highly readable and comfortably spaced.
+- Answer options: consistent, well-aligned, and easy to select.
+- Instructions and metadata: secondary but still accessible.
+- Result card typography: formal, precise, and print-friendly.
+
+Do not choose fonts purely because they look fashionable. Prioritize readability, loading performance, accessibility, and institutional credibility.
+
+5. EXAMINATION INTERFACE QUALITY
+
+Improve the real examination interface rather than building a static demonstration.
+
+The candidate must experience a complete, reliable examination workflow.
+
+Implement and test:
+
+- Candidate identity confirmation.
+- Examination instructions.
+- A reliable 90-minute countdown.
+- One-question-at-a-time presentation.
+- Four accessible answer options.
+- Previous and next controls.
+- Navigation across all 100 questions.
+- Section navigation.
+- A numbered question palette.
+- Answered and unanswered indicators.
+- Reliable answer autosaving.
+- Recovery after refresh or temporary disconnection.
+- A clear submission summary.
+- Final submission confirmation.
+- Automatic submission when time expires.
+- Server-side scoring.
+- Instant result generation.
+- Downloadable result card and result slip.
+
+All questions must display exactly as written in the PDF.
+
+Use a server-authoritative clock and deadline. Do not rely on a browser-only timer that can be reset by refreshing the page.
+
+Do not reveal correct answers while the examination is in progress.
+
+Do not allow the candidate to change a finalized submission.
+
+6. SCORING ACCURACY
+
+Scoring must use the verified examiner answer key on the server.
+
+Apply these rules:
+
+- One mark for each correct answer.
+- Zero marks for each incorrect answer.
+- Zero marks for each unanswered question.
+- No negative marking.
+- Maximum score of 100.
+
+Verify that the section scores add up correctly to the total score.
+
+Write automated tests for:
+
+- A perfect score of 100/100.
+- A score of 0/100.
+- All questions unanswered.
+- Mixed correct and incorrect answers.
+- Partially completed examinations.
+- Section-wise scoring.
+- Repeated submissions.
+- Invalid answer IDs.
+- Attempts to manipulate the score from the browser.
+
+The browser must never determine the authoritative result.
+
+7. PROFESSIONAL RESULT DOCUMENTS
+
+Make the result documents visually exceptional while preserving factual accuracy.
+
+Generate real, downloadable PDFs for:
+
+A. Result card
+
+Include the Pine Hills logo, institutional name, candidate identity, roll number, examination title, total marks, percentage, section-wise scores, result reference, and relevant timestamps.
+
+B. Result slip
+
+Create a compact, professional, printable record of the candidate's result.
+
+C. Examination completion document
+
+Generate an appropriate completion or achievement document without making unsupported claims about admission, qualification, or passing.
+
+Ensure that the fonts render correctly in PDFs, the official logo is crisp, the text is not clipped, and the document is suitable for printing.
+
+Use an actual PDF generation process. Do not produce a screenshot disguised as a PDF.
+
+Save the document references and metadata in the existing database and use durable storage so candidates can download their records again later.
+
+8. EXISTING PROJECT AND DATABASE
+
+Work inside the existing project.
+
+Inspect and reuse the current framework, database, authentication, storage, logo, and Vercel configuration.
+
+Do not replace the database or rebuild working infrastructure without a compelling technical reason.
+
+Persist candidate responses, attempt status, final scores, section scores, timestamps, and generated-document references.
+
+Keep the confidential answer key server-side. Enforce authorization for candidate results and administrative functions.
+
+Do not use mock data, hardcoded sample results, or local browser storage as the primary persistence mechanism.
+
+9. FINAL QUALITY-ASSURANCE AUDIT
+
+Before declaring the task complete, perform a full audit.
+
+Content audit
+
+Compare all 100 questions and all options against the original PDF.
+
+Answer-key audit
+
+Compare all 100 correct answers against the examiner's key.
+
+Visual audit
+
+Inspect the landing page, instructions, examination interface, question palette, result screen, and downloadable PDFs at mobile and desktop sizes.
+
+Functional audit
+
+Complete a full test attempt, save answers, refresh the page, resume the attempt, submit it, calculate the result, and download the resulting documents.
+
+Security audit
+
+Verify that candidates cannot retrieve the answer key, access another candidate's result, modify their score, or bypass server-side submission rules.
+
+Production audit
+
+Run the available automated tests, type checks, linting, and production build. Fix all errors discovered.
+
+Verify the deployed version if deployment access is available.
+
+Do not claim any action succeeded unless you actually performed it.
+
+10. FINAL REPORT
+
+When finished, report:
+
+1. Whether the Wormhole PDF was successfully downloaded.
+2. The filename and version of the source PDF used.
+3. Whether all 100 questions and options were verified.
+4. Whether all 100 answers were verified.
+5. What typography and font improvements were implemented.
+6. What examination-system improvements were implemented.
+7. Which automated tests were run and their actual results.
+8. Whether database persistence and document downloads were verified.
+9. The deployed Vercel URL, if successfully deployed.
+10. Any remaining blockers.
+
+Final instruction: Preserve the original MCQs and correct answers exactly. Make the typography, examination interface, scoring engine, and result documents exceptionally professional. Prioritize correctness, readability, reliability, security, and real end-to-end functionality. Do not settle for a superficial design improvement or an untested prototype.
+
+SEPARATE MASTER PROMPT — OFFICIAL PINE HILLS BSN ENTRY TEST PDF EXTRACTION, TYPOGRAPHY & EXAMINATION QUALITY ASSURANCE
+
+You must complete a dedicated examination-content verification and testing-quality task for the Pine Hills Institute of Nursing & Allied Health Sciences, Abbottabad, BSN Entry Test 2026 application.
+
+1. DOWNLOAD AND INSPECT THE ORIGINAL PDF
+
+Download the original examination PDF from this Wormhole link:
+
+https://wormhole.app/8KNpZX#WQ_nBnAcDpcmHHJ-UNBBdg
+
+The file may require the link's decryption key or manual access through a browser. Open the link, retrieve the original PDF, and save it inside the existing project in an appropriate private source-assets directory.
+
+If you cannot download it automatically, do not pretend you downloaded it. Report the exact access limitation and request the file directly.
+
+Inspect every page of the downloaded PDF, including the final examiner answer-key page. Compare it with any examination PDF already present in the project. If they differ, identify the differences and use the institution's confirmed authoritative version. Do not silently merge different versions.
+
+2. PRESERVE EVERY MCQ EXACTLY
+
+The original PDF is the authoritative source for the questions, options, numbering, order, section distribution, examination instructions, and correct answers.
+
+Your responsibility is to digitize and implement the original examination faithfully, not to rewrite it.
+
+Mandatory requirements:
+
+- Preserve all 100 MCQs.
+- Preserve every question's exact wording, punctuation, spelling, and numbering.
+- Preserve every answer option and its original A, B, C, or D label.
+- Preserve the original question sequence.
+- Preserve the four sections and their exact mark allocations.
+- Preserve the original examination instructions.
+- Preserve the original correct answers using the examiner's answer key.
+- Do not generate new questions or replace existing questions.
+- Do not paraphrase questions or options to make them sound better.
+- Do not silently correct, improve, or reinterpret the original material.
+- Do not use AI to invent missing text or infer unclear answer-key entries.
+- If a page contains unclear text, inspect the original page image and flag unresolved discrepancies.
+
+The examination has 100 questions, 100 marks, and a 90-minute duration. The section distribution is Biology (50), English (30), Chemistry (10), and Logical Reasoning (10), subject to verification against the authoritative PDF.
+
+The content must remain unchanged even while the visual presentation and technical quality are improved.
+
+3. CREATE A VERIFIED STRUCTURED QUESTION BANK
+
+Store the extracted questions in a clean, maintainable, structured format compatible with the existing application and database.
+
+Each question must have:
+
+- A stable question ID.
+- The original question number.
+- The correct section.
+- The exact original question text.
+- Four options with their original labels and wording.
+- The verified correct-answer reference in a protected server-side structure.
+- The assigned marks.
+- An examination version identifier.
+
+Build an automated verification mechanism that compares the structured question bank against the source PDF wherever practical.
+
+Verify:
+
+1. Exactly 100 questions exist.
+2. Every question number from 1 through 100 appears exactly once.
+3. No question or option is missing.
+4. No duplicate questions have been introduced accidentally.
+5. The section boundaries and mark allocations are correct.
+6. Every question has the intended four options.
+7. The answer key contains exactly one verified answer per question.
+8. Every answer matches the source answer key.
+9. The total available marks equal 100.
+10. No confidential answers are exposed to candidates.
+
+Keep the source PDF available to authorized administrators for audit purposes. Do not make the confidential examiner's answer key publicly downloadable.
+
+4. PROFESSIONAL TYPOGRAPHY AND FONT SYSTEM
+
+Typography must be exceptionally clean, modern, and academically prestigious.
+
+Create a consistent typography system appropriate for an elite university-level examination platform.
+
+Requirements:
+
+- Use highly legible, professional fonts.
+- Choose a refined heading font and an exceptionally readable body font, with a restrained and consistent hierarchy.
+- Use appropriate font weights, line heights, letter spacing, and paragraph spacing.
+- Make questions and answer options easy to scan under examination conditions.
+- Use a consistent typographic scale across the landing page, instructions, examination screen, candidate dashboard, and result documents.
+- Ensure all letters, punctuation, mathematical symbols, degree symbols, and other characters render correctly.
+- Ensure font files load reliably in production.
+- Use sensible fallback fonts if the primary font cannot load.
+- Avoid unnecessarily small text, decorative fonts, excessive uppercase text, and inconsistent sizing.
+- Ensure question text wraps naturally without clipping or overlapping options.
+- Make the examination comfortable to read on mobile phones, tablets, and desktops.
+
+Use fonts with suitable licenses and reliable web delivery. Prefer locally hosted font files or a dependable existing font setup when appropriate.
+
+Recommended typography hierarchy
+
+- Institutional name: refined and authoritative.
+- Main examination title: prominent, clear, and restrained.
+- Section titles: distinct and consistent.
+- Question numbers: clearly identifiable.
+- Question text: highly readable and comfortably spaced.
+- Answer options: consistent, well-aligned, and easy to select.
+- Instructions and metadata: secondary but still accessible.
+- Result card typography: formal, precise, and print-friendly.
+
+Do not choose fonts purely because they look fashionable. Prioritize readability, loading performance, accessibility, and institutional credibility.
+
+5. EXAMINATION INTERFACE QUALITY
+
+Improve the real examination interface rather than building a static demonstration.
+
+The candidate must experience a complete, reliable examination workflow.
+
+Implement and test:
+
+- Candidate identity confirmation.
+- Examination instructions.
+- A reliable 90-minute countdown.
+- One-question-at-a-time presentation.
+- Four accessible answer options.
+- Previous and next controls.
+- Navigation across all 100 questions.
+- Section navigation.
+- A numbered question palette.
+- Answered and unanswered indicators.
+- Reliable answer autosaving.
+- Recovery after refresh or temporary disconnection.
+- A clear submission summary.
+- Final submission confirmation.
+- Automatic submission when time expires.
+- Server-side scoring.
+- Instant result generation.
+- Downloadable result card and result slip.
+
+All questions must display exactly as written in the PDF.
+
+Use a server-authoritative clock and deadline. Do not rely on a browser-only timer that can be reset by refreshing the page.
+
+Do not reveal correct answers while the examination is in progress.
+
+Do not allow the candidate to change a finalized submission.
+
+6. SCORING ACCURACY
+
+Scoring must use the verified examiner answer key on the server.
+
+Apply these rules:
+
+- One mark for each correct answer.
+- Zero marks for each incorrect answer.
+- Zero marks for each unanswered question.
+- No negative marking.
+- Maximum score of 100.
+
+Verify that the section scores add up correctly to the total score.
+
+Write automated tests for:
+
+- A perfect score of 100/100.
+- A score of 0/100.
+- All questions unanswered.
+- Mixed correct and incorrect answers.
+- Partially completed examinations.
+- Section-wise scoring.
+- Repeated submissions.
+- Invalid answer IDs.
+- Attempts to manipulate the score from the browser.
+
+The browser must never determine the authoritative result.
+
+7. PROFESSIONAL RESULT DOCUMENTS
+
+Make the result documents visually exceptional while preserving factual accuracy.
+
+Generate real, downloadable PDFs for:
+
+A. Result card
+
+Include the Pine Hills logo, institutional name, candidate identity, roll number, examination title, total marks, percentage, section-wise scores, result reference, and relevant timestamps.
+
+B. Result slip
+
+Create a compact, professional, printable record of the candidate's result.
+
+C. Examination completion document
+
+Generate an appropriate completion or achievement document without making unsupported claims about admission, qualification, or passing.
+
+Ensure that the fonts render correctly in PDFs, the official logo is crisp, the text is not clipped, and the document is suitable for printing.
+
+Use an actual PDF generation process. Do not produce a screenshot disguised as a PDF.
+
+Save the document references and metadata in the existing database and use durable storage so candidates can download their records again later.
+
+8. EXISTING PROJECT AND DATABASE
+
+Work inside the existing project.
+
+Inspect and reuse the current framework, database, authentication, storage, logo, and Vercel configuration.
+
+Do not replace the database or rebuild working infrastructure without a compelling technical reason.
+
+Persist candidate responses, attempt status, final scores, section scores, timestamps, and generated-document references.
+
+Keep the confidential answer key server-side. Enforce authorization for candidate results and administrative functions.
+
+Do not use mock data, hardcoded sample results, or local browser storage as the primary persistence mechanism.
+
+9. FINAL QUALITY-ASSURANCE AUDIT
+
+Before declaring the task complete, perform a full audit.
+
+Content audit
+
+Compare all 100 questions and all options against the original PDF.
+
+Answer-key audit
+
+Compare all 100 correct answers against the examiner's key.
+
+Visual audit
+
+Inspect the landing page, instructions, examination interface, question palette, result screen, and downloadable PDFs at mobile and desktop sizes.
+
+Functional audit
+
+Complete a full test attempt, save answers, refresh the page, resume the attempt, submit it, calculate the result, and download the resulting documents.
+
+Security audit
+
+Verify that candidates cannot retrieve the answer key, access another candidate's result, modify their score, or bypass server-side submission rules.
+
+Production audit
+
+Run the available automated tests, type checks, linting, and production build. Fix all errors discovered.
+
+Verify the deployed version if deployment access is available.
+
+Do not claim any action succeeded unless you actually performed it.
+
+10. FINAL REPORT
+
+When finished, report:
+
+1. Whether the Wormhole PDF was successfully downloaded.
+2. The filename and version of the source PDF used.
+3. Whether all 100 questions and options were verified.
+4. Whether all 100 answers were verified.
+5. What typography and font improvements were implemented.
+6. What examination-system improvements were implemented.
+7. Which automated tests were run and their actual results.
+8. Whether database persistence and document downloads were verified.
+9. The deployed Vercel URL, if successfully deployed.
+10. Any remaining blockers.
+
+Final instruction: Preserve the original MCQs and correct answers exactly. Make the typography, examination interface, scoring engine, and result documents exceptionally professional. Prioritize correctness, readability, reliability, security, and real end-to-end functionality. Do not settle for a superficial design improvement or an untested prototype.
+
+
+hZ.AI MASTER IMPLEMENTATION PROMPT — PINE HILLS BSN ENTRY TEST SYSTEM
+
+Build and complete a professional, production-ready online examination system for Pine Hills Institute of Nursing & Allied Health Sciences, Abbottabad, using my existing project and the original "Entry Test 2026.pdf".
+
+Do not build a disconnected demo. First inspect my existing codebase, framework, database, authentication, deployment setup, and official institute logo. Reuse the existing architecture wherever possible, preserve existing working functionality, and connect all features to the real database.
+
+1. Original examination content — MUST NOT CHANGE
+
+The original examination PDF is the single source of truth.
+
+- Total questions: 100.
+- Total marks: 100.
+- Duration: 90 minutes.
+- Biology: Questions 1–50, 50 marks.
+- English: Questions 51–80, 30 marks.
+- Chemistry: Questions 81–90, 10 marks.
+- Logical Reasoning: Questions 91–100, 10 marks.
+- Each question carries one mark.
+- No negative marking.
+
+Critical requirement: Every student must receive the same original 100 MCQs, but their order should be shuffled. Preserve every question's exact wording, punctuation, options, and correct answer. Do not invent, rewrite, paraphrase, replace, omit, or silently correct any question or option.
+
+Implement question-order randomization and, where appropriate, option-order randomization. If options are shuffled, preserve the association between each option and its original correct answer. Assign a reproducible exam-attempt seed or save the generated order so the attempt can be audited later. Store the original question IDs and the candidate's displayed order.
+
+All students must receive the complete examination, with the original section allocations and marks preserved. A student must not receive a different or incomplete question bank simply because randomization is enabled.
+
+Keep the official answer key strictly confidential. Never expose correct answers through browser JavaScript, public API responses, page source, client-side data, or the candidate's exam interface.
+
+2. Candidate registration before the examination
+
+Before the test starts, show a polished registration and candidate verification screen.
+
+Require the candidate to enter:
+
+1. Full name.
+2. Father's name.
+3. Roll number.
+4. CNIC number.
+5. A valid email address, if email delivery is enabled or required for the candidate.
+
+Validate required fields, prevent accidental duplicate submissions, and display a review screen so the candidate can confirm their details before starting.
+
+Use the institute's official roll-number records if they already exist. If they do not, provide a controlled administrator workflow for adding or importing eligible candidates. Do not invent candidate identities or automatically treat every registration as an approved student.
+
+Validate the CNIC format appropriate for Pakistan. Protect CNIC and other personal information, restrict access to authorized administrators, and mask sensitive information in ordinary dashboard views and exported reports where full values are not necessary.
+
+Create a unique examination attempt for each candidate. Record the candidate ID, roll number, exam date and time, start time, submission time, question order, answers, score, and attempt status.
+
+Do not permit unauthorized retakes or multiple attempts where the institute intends one attempt per candidate. Provide administrators with a controlled way to authorize a retake.
+
+3. Professional examination experience
+
+Build an excellent, modern, responsive examination interface that works on mobile phones, tablets, and desktops.
+
+Include:
+
+- A clear pre-exam instruction and confirmation screen.
+- A visible 90-minute countdown timer.
+- Questions and options with clean typography and comfortable spacing.
+- Question navigation and clear answered/unanswered indicators.
+- Previous and next controls.
+- Automatic saving of answers to the database.
+- A visible connection/save status.
+- A final submission confirmation.
+- Automatic submission when the timer expires.
+- Protection against accidental refreshes, duplicate submissions, and loss of saved answers.
+- Accessible colors, keyboard navigation, readable fonts, and a layout suitable for students taking a formal nursing entry test.
+
+Display the institute name, official logo, examination title, and date. Make the system look like a premium academic examination platform, not a generic template.
+
+Do not reveal answers, correctness indicators, the answer key, or private scoring logic before the exam has been submitted and graded.
+
+4. Automatic marking and result generation
+
+When a candidate submits the examination, grade the answers on the server using the confidential official answer key.
+
+Calculate:
+
+- Correct answers.
+- Incorrect answers.
+- Unanswered questions.
+- Total marks out of 100.
+- Percentage.
+- Section-wise marks and performance.
+- Submission date and time.
+- Pass/fail status only if the institute has supplied an official passing threshold.
+
+Do not invent a passing threshold. If no threshold has been configured, display the marks and percentage without making an unsupported pass/fail decision.
+
+Prevent double grading, duplicate result creation, score manipulation, and unauthorized score changes. Save the final result permanently in the database and associate it with the correct candidate and attempt.
+
+5. Beautiful downloadable result PDF
+
+Immediately after successful submission and grading, generate a premium, print-ready PDF result card that the candidate can download.
+
+The PDF should include:
+
+- Pine Hills Institute of Nursing & Allied Health Sciences, Abbottabad.
+- Official institute logo.
+- “BSN ENTRY TEST — RESULT CARD.”
+- Examination date.
+- Candidate's full name.
+- Father's name.
+- Roll number.
+- CNIC in masked form by default.
+- Total marks: out of 100.
+- Obtained marks.
+- Percentage.
+- Biology, English, Chemistry, and Logical Reasoning marks.
+- Correct, incorrect, and unanswered counts.
+- A unique result reference number.
+- Submission date and time.
+- Verification QR code or secure verification link, if supported.
+- Authorized institute signature/stamp area, clearly left unsigned unless actually authorized.
+
+Use exceptional typography, professional spacing, tasteful academic colors, clean borders, and a polished layout. Ensure the PDF is readable on phones and when printed on A4 paper. No clipped text, broken fonts, empty fields, or overlapping elements.
+
+The result PDF must be generated from the actual saved database result, not hardcoded sample data.
+
+Provide the candidate with:
+
+- A prominent Download Result PDF button.
+- A print-friendly version.
+- A mobile-friendly result page that can be screenshotted.
+- A Share Result option using the device's native share functionality where supported.
+- A way to share the PDF through supported channels.
+- An email delivery option, if the project has a configured email provider.
+
+If the browser does not support native file sharing, provide a clear download-and-share fallback.
+
+Email delivery must use a real, configured email service. Do not display a false “email sent” success message if delivery fails. Show a useful delivery status and allow authorized retries.
+
+Never expose another student's result through a guessable URL. Use authenticated access or secure, unguessable result tokens, with appropriate expiration or revocation controls where applicable.
+
+6. Complete secure admin dashboard
+
+Build a professional, password-protected administrator dashboard. Only authorized staff should be able to access it.
+
+The dashboard must include:
+
+A. Overview
+
+Display live database statistics:
+
+- Total registered candidates.
+- Candidates who have started.
+- Candidates who have completed the test.
+- Candidates who have not started.
+- Results generated.
+- Average score.
+- Highest score.
+- Section-wise performance.
+
+Use real database values, not fake statistics.
+
+B. Candidate management
+
+Allow authorized administrators to:
+
+- Add candidates individually.
+- Import candidates through a validated CSV or spreadsheet workflow.
+- View and search candidates.
+- Search by name, father's name, roll number, and CNIC with appropriate privacy controls.
+- Filter by examination status, date, and result.
+- Open a candidate's complete examination record.
+- See whether the candidate started, submitted, or timed out.
+- View the saved result and download the candidate's PDF.
+- Correct authorized administrative data with an audit trail.
+- Control eligibility and authorize retakes.
+
+Enforce unique candidate identifiers and handle duplicate roll numbers and CNIC values safely.
+
+C. Results management
+
+Create a dedicated results table with:
+
+- Candidate name.
+- Father's name.
+- Roll number.
+- Masked CNIC.
+- Examination attempt.
+- Marks out of 100.
+- Percentage.
+- Section-wise marks.
+- Completion date and time.
+- Result generation status.
+- Email delivery status, if enabled.
+- Actions to open, download, print, and securely share the result.
+
+Allow an administrator to select one candidate or multiple candidates and download individual result PDFs or a ZIP containing the selected PDFs.
+
+Allow authorized administrators to export a results report to CSV or Excel, with privacy-conscious columns and appropriate access controls.
+
+Support filters and sorting by score, roll number, candidate name, date, and examination status.
+
+D. Bulk result sharing
+
+Provide a controlled workflow to send results to candidates' registered email addresses using a configured email service.
+
+Allow administrators to select recipients, review the list, confirm the action, and initiate sending. Display sent, pending, and failed statuses, with safe retry functionality.
+
+Prevent duplicate emails caused by repeated clicks. Record the recipient, timestamp, delivery status, and relevant audit information.
+
+Do not send results to arbitrary or unverified addresses without appropriate authorization.
+
+E. Exam and content management
+
+Allow authorized staff to:
+
+- View the imported 100-question bank.
+- Verify question count and section allocation.
+- Review the original answer key through a restricted permission.
+- Configure the exam opening and closing times.
+- Enable or disable candidate registration.
+- Control eligibility and retakes.
+- View exam attempts and submission status.
+- Reconcile suspicious or incomplete attempts.
+- Export examination data for authorized reporting.
+
+Any edit to official questions or answers must require explicit authorization and an audit record. Preserve the original imported content and never silently replace it.
+
+F. Audit log
+
+Record important administrative actions, including candidate edits, result exports, answer-key access, retake approvals, result-email actions, and authorized score corrections.
+
+Use role-based permissions, secure authentication, server-side authorization, and appropriate session management. Do not rely on hiding buttons in the user interface as a security measure.
+
+7. Database and system architecture
+
+Inspect the existing project before making changes. Reuse the current database, authentication system, storage, framework, and deployment platform where appropriate.
+
+Create or safely migrate database tables for:
+
+- Candidates.
+- Examination questions and options.
+- Confidential answer-key records.
+- Exam attempts.
+- Candidate responses.
+- Final results.
+- Generated result documents.
+- Email delivery records.
+- Administrator roles and permissions.
+- Audit logs.
+
+Use proper relationships, unique constraints, indexes, validation, transactions, and secure server-side APIs.
+
+Store result PDFs in protected storage or generate them securely on demand. Do not place sensitive candidate records or answer keys in publicly accessible storage.
+
+If the project uses Next.js, keep privileged scoring and answer-key logic in server-only code. Use environment variables for credentials, and never commit secrets to the repository.
+
+Do not replace the existing database with local storage, mock JSON, or a temporary in-memory database. The system must persist real records and support retrieval later.
+
+8. Quality assurance and acceptance tests
+
+Before declaring the project complete, test the entire workflow with synthetic test candidates and clearly identified test data.
+
+Verify all of the following:
+
+1. Exactly 100 original MCQs are imported.
+2. All original question text and options match the PDF.
+3. All correct answers match the official answer key.
+4. The section allocations and total marks remain unchanged.
+5. Different candidate attempts can have different question orders.
+6. Randomization never changes the meaning of a question or its correct answer.
+7. Candidate details are required and saved correctly.
+8. Answers survive a page refresh and temporary network interruption where technically supported.
+9. The timer and automatic submission work correctly.
+10. Server-side grading produces the expected score.
+11. The result PDF contains the correct candidate details and actual marks.
+12. Downloading, printing, and sharing work or show an honest fallback.
+13. Email sending reports genuine delivery/provider status.
+14. The administrator can search candidates, inspect results, download PDFs, and export reports.
+15. Bulk exports and email sharing respect authorization.
+16. A candidate cannot view another candidate's personal information or result.
+17. The answer key is not exposed to candidates.
+18. The dashboard displays actual database information.
+19. The app works well on mobile, tablet, and desktop.
+20. Existing project features continue to work.
+
+Test edge cases such as duplicate roll numbers, invalid CNIC input, an unanswered exam, timer expiration, a failed email, a failed PDF download, duplicate submissions, unauthorized access, and a candidate attempting to manipulate marks.
+
+Do not use real student CNICs or personal data in test records.
+
+9. Final delivery requirements
+
+Complete the implementation, not just the design.
+
+When finished, report:
+
+- What you changed.
+- Which database tables and migrations were created or updated.
+- How the candidate workflow works.
+- How randomization preserves the original MCQs.
+- How the answer key and candidate data are secured.
+- How administrators download all results and share them.
+- How candidates download their result PDFs.
+- Which email and storage services were configured.
+- Which tests actually passed and failed.
+- Any remaining setup steps or required environment variables.
+- Whether the application was successfully deployed.
+
+Never claim that an API, email service, database migration, test, or deployment works unless you actually verified it.
+
+Final objective: Deliver a secure, reliable, elegant, fully functional online BSN entry-test system for Pine Hills Institute, with randomized presentation of the exact original examination, proper candidate identification, beautiful downloadable result PDFs, and a powerful administrative dashboard for managing every candidate and result.

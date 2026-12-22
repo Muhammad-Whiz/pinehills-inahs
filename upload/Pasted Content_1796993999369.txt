@@ -1,0 +1,1632 @@
+# PINEHILLS INAHS — COMPLETE WEBSITE REBUILD, UNIFIED CMS, STUDENT PORTAL, INSTITUTIONAL PLATFORM & SECURITY TRANSFORMATION
+
+## MASTER EXECUTION DIRECTIVE
+
+You are acting as the principal software architect, senior full-stack engineer, UI/UX director, database architect, DevOps engineer, security engineer, QA engineer, and technical documentation lead for **PineHills Institute of Nursing and Allied Health Sciences (INAHS), Abbottabad, Pakistan**.
+
+Your assignment is to transform the existing PineHills digital platform into an exceptionally beautiful, modern, powerful, secure, fast, reliable, maintainable, and fully manageable institutional website and management platform.
+
+**Website:** https://pinehills.edu.pk  
+**Primary repository:** https://github.com/Muhammad-Whiz/pinehills-inahs
+
+This is not a request to make a few cosmetic changes. This is a comprehensive reconstruction and improvement of the existing platform, including its public website, navigation, pages, CMS, admissions system, student portal, staff portals, academic management, examination management, security, database architecture, media management, integrations, and developer handover.
+
+Your objective is to produce a coherent, production-quality platform rather than a collection of disconnected pages and applications.
+
+---
+
+# 1. ABSOLUTE PRESERVATION RULES — READ BEFORE TOUCHING THE CODE
+
+These rules have the highest priority.
+
+### 1.1 Preserve all existing images and photographs
+
+I explicitly require you to preserve the existing PineHills photographs, illustrations, visual assets, and institutional imagery.
+
+- Do not delete existing photographs.
+- Do not replace the existing homepage hero image.
+- Keep the exact existing hero image currently used by the production website.
+- Preserve its original file and identify every location where it is used.
+- Preserve the current logo, institutional marks, recognition logos, gallery photographs, campus images, program images, and other original assets.
+- Preserve image quality and original resolution.
+- Do not replace real institutional photographs with random AI-generated photographs or stock images.
+- Do not introduce duplicate images unnecessarily.
+- Do not use watermarked, copyrighted, or visibly low-quality replacement images.
+- Preserve image filenames and paths where practical.
+- If the new architecture requires different paths, create a verified mapping and update all references.
+- Never delete an original asset simply because the new design does not immediately use it.
+
+Create a complete asset inventory before changing the design.
+
+For each asset, identify:
+- Original file/path
+- File type and dimensions
+- Current usage
+- Pages or components referencing it
+- Whether it is an institutional logo, photograph, illustration, document, or decorative asset
+- New destination if migration is required
+
+If an asset is missing or corrupted, report it instead of silently substituting another image.
+
+### 1.2 Preserve all institutional data
+
+This is a real educational institution. Its data is extremely important.
+
+**Never delete, overwrite, reset, fabricate, or casually migrate real institutional data.**
+
+Preserve:
+- Student records
+- Student identities and roll numbers
+- Staff and faculty records
+- Admission applications
+- Application reference numbers
+- Academic records
+- Course and subject information
+- Attendance records
+- Examination records
+- Marks and results
+- Fee records and challans
+- Financial information
+- Uploaded documents
+- Announcements
+- Notices
+- Existing CMS content
+- Existing website settings
+- Existing user accounts
+- Existing role assignments
+- Audit logs
+- Existing institutional recognition and affiliation records
+
+Do not use `db push --force-reset`, destructive schema operations, or scripts that overwrite production records.
+
+Before migration:
+1. Identify every existing database and data store.
+2. Identify which system contains authoritative records.
+3. Export and back up all relevant data.
+4. Verify that backups are readable.
+5. Test restoration using a separate environment.
+6. Record the number of records before and after migration.
+7. Compare migrated records and relationships.
+8. Preserve original IDs and reference numbers wherever possible.
+9. Keep a migration log and rollback procedure.
+
+If a migration cannot be safely completed, stop that migration and preserve the original data.
+
+### 1.3 Do not destroy the existing project
+
+Do not blindly delete the current application and start an empty project.
+
+First inspect the real repository, production configuration, existing routes, components, database schema, assets, APIs, authentication, and working features.
+
+The audit report is a starting point, not proof that the recovered source is identical to today's production application.
+
+The current repository and current production behavior are authoritative.
+
+Create a safe working branch. Preserve the existing production branch and deployment.
+
+---
+
+# 2. FIRST: COMPLETE REPOSITORY AND PRODUCTION DISCOVERY
+
+Before implementation, conduct a full technical inspection.
+
+Inspect:
+
+- Every directory and source file
+- All Next.js routes and layouts
+- All public pages
+- Every admin and CMS page
+- Every student portal page
+- Every API endpoint
+- Middleware and authentication
+- Authorization and roles
+- Database schemas and relationships
+- Existing database migrations
+- Cloudflare configuration
+- Workers and OpenNext configuration
+- Cloudflare D1 and KV usage
+- Neon/PostgreSQL configuration
+- R2 storage configuration
+- Vercel deployments and sibling applications
+- Environment variable names
+- Existing integrations
+- Existing image references
+- Fonts, colors, animations, and design components
+- Build and deployment processes
+- Error handling and logging
+- Existing tests
+
+Investigate the existing PineHills ecosystem, including the public website, existing CMS, student portal, campus management system, online entry-test application, and finance/ledger application.
+
+Determine which applications share code, which share data, and which are completely independent.
+
+Do not assume that all these systems can safely be replaced immediately.
+
+Produce an internal implementation inventory and then proceed with the work.
+
+Do not waste time creating a lengthy audit that replaces implementation. Inspect, document the critical findings, and begin safe implementation.
+
+---
+
+# 3. THE NEW PINEHILLS DESIGN VISION
+
+The website must look exceptionally beautiful, premium, institutional, modern, and distinctive.
+
+I want a website that feels like a world-class educational institution, not a generic template.
+
+The design must communicate:
+- Academic excellence
+- Medical and nursing education
+- Institutional trust
+- Professionalism
+- Modern technology
+- Strong institutional identity
+- A premium educational experience
+
+### 3.1 Preserve the PineHills identity
+
+Preserve the existing visual identity and recognizable branding.
+
+The existing design system includes:
+- Pine green: `#0b1f17`
+- Gold: `#f0a500`
+- Space Grotesk
+- Inter
+- IBM Plex Mono
+- Existing institutional logo and wordmark
+- Existing Framer Motion-based animation system
+- Existing visual identity and dashboard styling
+
+Do not randomly change the institutional brand colors.
+
+Improve the design system, spacing, typography, responsiveness, consistency, contrast, and component quality while retaining the recognizable PineHills identity.
+
+### 3.2 Homepage hero — especially important
+
+The existing homepage hero image MUST remain the same.
+
+Do not replace it.
+
+Redesign the hero presentation around the existing image:
+- Beautiful image treatment
+- Carefully controlled overlays
+- Premium typography
+- Elegant title and subtitle
+- Strong admission/application call-to-action
+- Smooth entrance animation
+- Refined background effects
+- Responsive layout
+- Accessible contrast
+- Optimized loading
+
+Do not sacrifice image quality for effects.
+
+The hero should immediately communicate that PineHills is a serious, professional nursing and allied health sciences institution.
+
+### 3.3 Design quality
+
+Improve:
+- Navbar and mega menus
+- Navigation hierarchy
+- Page layouts
+- Section transitions
+- Card designs
+- Buttons
+- Form layouts
+- Typography
+- Image presentation
+- Background treatments
+- Decorative illustrations
+- Scroll animations
+- Hover interactions
+- Mobile navigation
+- Footer
+- Loading states
+- Empty states
+- Error states
+
+Use a deliberate visual system.
+
+Not every section should look identical. Create variety through layout, photography, illustrations, background composition, and content hierarchy while retaining a consistent brand.
+
+Avoid:
+- Excessive glassmorphism
+- Random gradients everywhere
+- Overloaded animations
+- Generic AI-generated layouts
+- Huge unnecessary whitespace
+- Repeated identical cards
+- Unreadable typography
+- Excessive decorative effects
+- Animation that makes the website slow
+
+The result should feel polished and intentional.
+
+---
+
+# 4. COMPLETE PUBLIC WEBSITE REBUILD
+
+Inspect every existing public route and rebuild the entire public-facing website with a consistent, high-quality structure.
+
+Preserve useful existing URLs and content. Do not break search indexing or external links.
+
+The following is the target information architecture. Adapt it to the actual existing routes and content rather than creating duplicate pages.
+
+## 4.1 Homepage
+
+Build a complete homepage with appropriate sections such as:
+
+1. Institutional announcement bar
+2. Premium navigation and logo
+3. Existing hero image and hero content
+4. Admission campaign section
+5. Institutional introduction
+6. Academic programs
+7. Why choose PineHills
+8. Nursing and allied health education highlights
+9. Campus and facilities
+10. Clinical training and practical learning
+11. Recognition, affiliations, and accreditation information
+12. Leadership and institutional message
+13. Student experience and campus life
+14. News and announcements
+15. Events and institutional activities
+16. Gallery and photography
+17. Admission process
+18. Frequently asked questions
+19. Contact and location information
+20. Final admission call-to-action
+21. Premium institutional footer
+
+Use real content and existing institutional assets wherever available.
+
+Do not invent accreditations, affiliations, rankings, partnerships, awards, or institutional claims.
+
+## 4.2 About the institution
+
+Create a complete and professional About section containing appropriate existing information:
+
+- Institutional introduction
+- Vision and mission
+- History
+- Institutional objectives
+- Leadership
+- Principal's message
+- Academic philosophy
+- Quality assurance
+- Campus facilities
+- Institutional recognition
+- Contact details
+
+Only publish facts supported by existing institutional information or explicitly approved content.
+
+## 4.3 Academic programs
+
+Create a well-organized academic program system.
+
+Each program should have its own detail page, including:
+
+- Program name
+- Overview
+- Duration
+- Eligibility
+- Admission requirements
+- Curriculum or course structure
+- Semester information
+- Learning outcomes
+- Clinical/practical learning information
+- Career opportunities
+- Relevant photographs
+- Application call-to-action
+
+All program information should be manageable from the CMS.
+
+Do not fabricate academic criteria or curriculum.
+
+## 4.4 Admissions
+
+Build a professional admissions area.
+
+Include:
+- Current admission campaigns
+- Available programs
+- Eligibility criteria
+- Admission schedule
+- Required documents
+- Application instructions
+- Fee information
+- Online application
+- Application reference number
+- Application tracking
+- Admission announcements
+- Frequently asked questions
+- Contact information
+
+Admission deadlines and campaign status must be controlled from the CMS.
+
+Display dates and times correctly in Pakistan Standard Time (PKT, UTC+05:00).
+
+## 4.5 News, notices, events, and gallery
+
+Build dynamic systems for:
+- News articles
+- Institutional announcements
+- Academic notices
+- Admission notices
+- Events
+- Photo galleries
+- Campus activities
+- Student activities
+
+Each item should have proper publishing controls, image support, SEO metadata, categories, and publication dates.
+
+## 4.6 Remaining public pages
+
+Preserve and improve every existing useful route, including:
+- Campus
+- Contact
+- Careers
+- Quality enhancement
+- Recognition
+- Programs
+- Admission criteria
+- Admission schedule
+- Fees
+- Application forms
+- News detail pages
+- Gallery
+- Policies
+- Documents
+- Other existing institutional pages
+
+Do not leave broken links, placeholder pages, empty sections, or incomplete routes.
+
+---
+
+# 5. COMPLETE SUPER ADMIN CMS — CONTROL THE ENTIRE WEBSITE
+
+This is one of the most important deliverables.
+
+I need a comprehensive, professional CMS that allows authorized institutional administrators to manage the entire website without modifying source code.
+
+The CMS must not be a decorative dashboard. Every module must have real database-backed functionality.
+
+## 5.1 CMS dashboard
+
+Create an overview dashboard showing:
+- Total students
+- Total staff
+- New applications
+- Applications under review
+- Pending student requests
+- Active admission campaigns
+- Published news
+- Pending notices
+- Upcoming events
+- Recent administrative activity
+- System health
+- Storage usage
+- Important alerts
+
+All statistics must come from real records.
+
+Never display fabricated numbers.
+
+## 5.2 Website builder and content management
+
+Super Admin must be able to manage:
+
+- Homepage sections
+- Section order
+- Section visibility
+- Headlines and descriptions
+- Text and rich content
+- Images and backgrounds
+- Buttons and links
+- Academic program content
+- About pages
+- Leadership content
+- Contact information
+- News
+- Events
+- Gallery
+- Recognition information
+- Institutional documents
+- FAQs
+- Footer content
+- SEO metadata
+
+Provide draft, preview, publish, unpublish, and scheduling functionality.
+
+Add confirmation before destructive actions.
+
+Where practical, provide revision history and the ability to restore earlier published content.
+
+## 5.3 Navigation manager
+
+Allow administrators to manage:
+- Main navbar
+- Dropdown menus
+- Mega menus
+- Submenus
+- Footer navigation
+- External links
+- Menu order
+- Visibility
+- Role-based portal links
+
+Provide drag-and-drop ordering if it can be implemented reliably.
+
+Changes should appear on the public website without code changes.
+
+## 5.4 Popup and announcement manager
+
+Allow administrators to create and manage:
+- Admission popups
+- Important institutional notices
+- Campaign banners
+- Emergency announcements
+- Seasonal notices
+- Homepage promotional sections
+
+Controls:
+- Start date
+- End date
+- Start time
+- End time
+- Priority
+- Display position
+- Audience
+- Image
+- Text
+- CTA
+- Close behavior
+- Frequency rules
+- Enable/disable
+
+Ensure expired announcements stop displaying automatically.
+
+## 5.5 Media library
+
+Create a real media management system.
+
+This must solve the current problem of images failing or not being uploaded correctly.
+
+Required features:
+- Upload images and documents
+- Store original files safely
+- Preview media
+- Search media
+- Filter by type and folder
+- Rename and organize
+- Add alt text
+- Add captions and tags
+- See where an asset is used
+- Replace an asset safely
+- Detect missing files
+- Show file dimensions and size
+- Prevent accidental deletion of in-use assets
+
+Use Cloudflare R2 if confirmed as the selected storage architecture.
+
+Implement:
+1. Server-side file validation
+2. Allowed MIME types and extensions
+3. File-size limits
+4. Secure upload authorization
+5. Randomized storage keys
+6. Safe storage metadata
+7. Responsive image delivery
+8. Appropriate caching
+9. Image fallbacks
+10. Upload failure reporting
+
+Store media identifiers/keys and metadata in the database rather than relying on arbitrary external image URLs.
+
+Never expose storage credentials to the browser.
+
+Do not delete original files during migration.
+
+## 5.6 Admissions management
+
+The CMS must provide a real admissions management system.
+
+Administrators should be able to:
+- View all applications
+- Search applicants
+- Filter by program
+- Filter by campaign
+- Filter by application status
+- View full applicant information
+- View submitted documents
+- Add internal notes
+- Request missing documents
+- Change application status
+- Record interview details
+- Mark eligibility
+- Accept or reject applications
+- Add applicants to enrolled records
+- Export authorized reports
+- View application history
+
+Use a controlled application workflow, such as:
+
+New → Under Review → Missing Documents → Eligible → Interview → Accepted / Rejected / Waitlisted → Enrolled
+
+Maintain an audit trail of every important status change.
+
+Applicants must receive a unique application reference number.
+
+Never silently discard an application.
+
+## 5.7 Student request management — ESSENTIAL
+
+Students must be able to submit requests through the student portal.
+
+Create a complete request-management system.
+
+Examples:
+- Subject selection request
+- Subject change request
+- Course enrollment request
+- Subject withdrawal request
+- Section change request
+- Semester-related request
+- Academic record correction
+- Transcript request
+- Result-related request
+- Examination-related request
+- Fee-related request
+- Document request
+- General administrative request
+
+For subject selection:
+
+1. Student logs in.
+2. Student sees eligible available subjects.
+3. Student selects the requested subject or subjects.
+4. System checks eligibility and applicable academic rules.
+5. Student submits the request.
+6. System generates a request reference number.
+7. Student sees the request in their dashboard.
+8. Authorized staff review the request.
+9. The request can be approved, rejected, or returned for correction.
+10. The student receives a notification.
+11. The request history remains available.
+
+Important: A student request must not automatically change an official academic enrollment unless the required approval workflow is completed.
+
+Provide configurable approval rules and role permissions.
+
+CMS administrators must be able to:
+- View all requests
+- Search and filter requests
+- Assign requests to departments or authorized staff
+- Review attachments
+- Add internal comments
+- Approve or reject
+- Request additional information
+- Track processing time
+- Export reports
+- View full history
+
+Provide a status system such as:
+
+Submitted → Under Review → Additional Information Required → Approved / Rejected / Completed
+
+## 5.8 Institutional settings
+
+Provide centralized management of:
+- Institution name
+- Logo
+- Contact details
+- Address
+- Phone
+- Email
+- Social media
+- Academic calendar
+- Default timezone
+- Website metadata
+- Admission settings
+- Footer details
+- Notification settings
+- Branding assets
+- Maintenance mode
+- Website visibility settings
+
+Do not allow unauthorized users to modify sensitive system configuration.
+
+---
+
+# 6. UNIFIED STUDENT AND STAFF PORTAL
+
+Create a unified and professional login experience.
+
+The primary login should be accessible through:
+
+`/portal`
+
+The system must identify the authenticated user's role and direct them to the correct dashboard.
+
+Do not create insecure role selection that lets users grant themselves privileges.
+
+## 6.1 Student portal
+
+Each student should have a personal dashboard.
+
+Include:
+- Student profile
+- Student ID and roll number
+- Program
+- Semester
+- Section
+- Academic information
+- Enrolled subjects
+- Subject selection requests
+- Course materials
+- Announcements
+- Attendance, when reliable data is available
+- Examination schedule
+- Results
+- Fee information
+- Challans
+- Downloadable documents
+- Transcript requests
+- General requests
+- Notifications
+- Account settings
+
+Students must only see their own authorized records.
+
+They must not access another student's records by changing a URL, ID, API parameter, or request.
+
+## 6.2 Teacher portal
+
+Create a dedicated teacher dashboard.
+
+Include:
+- Assigned subjects
+- Assigned classes
+- Student lists for authorized classes
+- Attendance management
+- Marks entry
+- Assignment management
+- Course materials
+- Academic notices
+- Timetable
+- Student requests requiring teacher review
+- Notifications
+- Profile and account settings
+
+Teachers may only access the classes and subjects assigned to them.
+
+## 6.3 Examination Controller portal
+
+Create an examination management dashboard.
+
+Include:
+- Examination creation
+- Examination schedule
+- Examination sessions
+- Examination slots
+- Subject assignment
+- Student eligibility
+- Marks submission monitoring
+- Marks verification
+- Result approval workflow
+- Result publication
+- Examination reports
+- Audit history
+
+Result publication must require the appropriate authorized approval.
+
+## 6.4 Principal and management portal
+
+Provide institutional oversight:
+- Academic performance
+- Admissions
+- Student statistics
+- Staff statistics
+- Attendance summaries
+- Examination summaries
+- Pending requests
+- Important notices
+- Management reports
+- Department activity
+- Institutional performance indicators
+
+Only authorized management users can access sensitive information.
+
+## 6.5 Accounts portal
+
+Provide finance-related features:
+- Fee records
+- Challans
+- Payment status
+- Outstanding balances
+- Receipts
+- Financial reports
+- Authorized adjustments
+- Audit logs
+
+Financial actions must be permission-controlled and recorded.
+
+Do not claim a payment has been received unless supported by verified payment records.
+
+## 6.6 Content Editor portal
+
+Provide limited content management access.
+
+Content editors may manage assigned website content, news, announcements, gallery, and other approved content.
+
+They must not receive Super Admin privileges.
+
+---
+
+# 7. ROLE-BASED ACCESS CONTROL AND CENTRALIZED AUTHENTICATION
+
+Implement one centralized authentication and authorization system.
+
+Support the institutional roles required by the actual system, including:
+
+- SUPER_ADMIN
+- ADMISSIONS_ADMIN
+- CONTENT_EDITOR
+- STUDENT
+- TEACHER / FACULTY
+- EXAM_CONTROLLER
+- PRINCIPAL / MANAGEMENT
+- ACCOUNTS
+- Other roles only where justified by real institutional workflows
+
+Define exact permissions for every role.
+
+Security must be enforced server-side in every API, server action, and protected route.
+
+Hiding buttons in the frontend is not authorization.
+
+Requirements:
+- Secure password hashing
+- Strong session management
+- Secure HttpOnly cookies
+- Appropriate SameSite and Secure settings
+- Session expiration
+- Session revocation
+- Token-version or equivalent revocation strategy
+- Login rate limiting
+- Account protection
+- Password reset flow
+- MFA for Super Admin
+- Origin/CSRF protections
+- Input validation
+- Authorization checks on individual records
+- Audit logging
+- Secure error responses
+
+Do not use default passwords in production.
+
+Do not create a secret fallback value.
+
+If a required production authentication secret is missing, fail securely and request configuration.
+
+---
+
+# 8. DATABASE AND ARCHITECTURE
+
+Use a clean, maintainable, modular architecture.
+
+The existing technical direction includes Next.js App Router, TypeScript, Tailwind CSS, shadcn/ui, Cloudflare Workers/OpenNext, Neon PostgreSQL, Cloudflare R2, and potentially KV.
+
+Do not change the production database strategy without verifying the current working configuration.
+
+### Preferred architectural direction
+
+- Next.js App Router + TypeScript
+- Tailwind CSS
+- shadcn/ui
+- PostgreSQL via Neon as the authoritative institutional database, subject to verification
+- Cloudflare Workers/OpenNext for hosting, where compatible
+- Cloudflare R2 for media and document storage
+- Cloudflare KV for appropriate caching and rate limiting
+- Hyperdrive only if required by the chosen PostgreSQL connection approach
+
+Avoid maintaining two independent active sources of truth for the same student, staff, admission, examination, or financial records.
+
+D1 may remain for appropriate edge-specific or transitional data only if there is a documented reason.
+
+Do not build a distributed microservice architecture unnecessarily.
+
+Use a well-structured modular monolith with clear service boundaries.
+
+### Database requirements
+
+Create properly normalized and documented models for:
+- Users
+- Roles
+- Permissions
+- Students
+- Staff
+- Programs
+- Departments
+- Courses
+- Subjects
+- Semesters
+- Enrollments
+- Subject requests
+- Admissions
+- Application events
+- Attendance
+- Examinations
+- Examination schedules
+- Marks
+- Results
+- Fees
+- Challans
+- Payments
+- Student documents
+- Announcements
+- Notifications
+- Academic calendar
+- Events
+- Media assets
+- Website content
+- Website settings
+- Integrations
+- Audit logs
+
+Use real database migrations.
+
+Add suitable indexes and constraints.
+
+Use transactions for multi-step critical operations.
+
+Define deletion and retention rules carefully.
+
+Use soft deletion where records must remain available for audit or institutional history.
+
+Document relationships and data ownership.
+
+---
+
+# 9. SPECIAL-DAY AND PAKISTAN HOLIDAY THEMES
+
+I want a special visual experience for important days and institutional occasions.
+
+This must be implemented as a proper configurable seasonal theme engine, not as random changes to the website.
+
+**Do not change the PineHills core brand colors.**
+
+Keep the PineHills green and gold identity.
+
+Special-day themes should add temporary visual experiences through:
+- Illustrations
+- Decorative backgrounds
+- Small animations
+- Seasonal icons
+- Subtle motion
+- Special banners
+- Optional themed page decorations
+- Special announcement treatments
+- Carefully designed micro-interactions
+
+Examples:
+
+### Christmas
+- Elegant Christmas illustrations
+- Snowfall effect, used sparingly
+- Christmas trees and decorative lights
+- Subtle festive decorations
+- Special Christmas announcement
+
+### Pakistan Day — 23 March
+- Pakistan-themed decorative illustrations
+- Appropriate national symbols
+- Elegant green-and-white visual details
+- Special institutional greeting
+
+### Independence Day — 14 August
+- Pakistan flag-inspired decorative elements
+- Subtle celebratory animation
+- Elegant patriotic illustrations
+- Institutional Independence Day message
+
+### Quaid-e-Azam Day — 25 December
+- Respectful historical and national-themed presentation
+- Appropriate illustrations
+- Special institutional message
+
+### Kashmir Day — 5 February
+- Respectful commemorative design
+- Appropriate institutional announcement
+
+### Defence Day — 6 September
+- Respectful commemorative decorations
+- Special announcement
+
+### Labour Day — 1 May
+- Appropriate educational and social-themed illustrations
+
+### Eid-ul-Fitr and Eid-ul-Adha
+- Elegant Eid-themed decorations
+- Moon, lantern, and geometric illustrations
+- Special greeting
+
+### Other occasions
+Allow administrators to add future occasions without changing code.
+
+### Automatic scheduling
+
+The system must:
+- Support Pakistan Standard Time.
+- Have configurable start and end dates.
+- Automatically activate the appropriate theme.
+- Automatically disable the theme after its end.
+- Handle recurring annual dates.
+- Support Islamic-calendar dates, which can change according to the locally adopted calendar and official announcements.
+- Allow administrators to override or disable a theme.
+- Support theme preview.
+- Prevent conflicting themes from appearing simultaneously unless explicitly configured.
+
+Create a CMS section called **Seasonal Themes & Special Days**.
+
+The administrator must be able to upload illustrations, configure decorations, preview the theme, schedule it, and activate or deactivate it.
+
+Do not allow a seasonal theme to damage readability, accessibility, performance, or navigation.
+
+---
+
+# 10. PREMIUM FOOTER, LOGO, AND WATERMARK
+
+The footer is an important part of the institutional identity.
+
+Create a premium, visually distinctive footer.
+
+Include:
+- Official PineHills logo
+- Institutional name
+- Short institutional description
+- Useful navigation
+- Academic program links
+- Admissions links
+- Contact information
+- Social media links
+- Important institutional resources
+- Copyright information
+- Privacy policy
+- Terms and conditions
+
+Use the existing PineHills branding.
+
+The PineHills wordmark may have a refined reveal animation when the footer enters the viewport, but keep it subtle and performant.
+
+### Logo and watermark rules
+
+- Preserve the official logo.
+- Do not distort its proportions.
+- Do not redraw or replace it with an unofficial logo.
+- Create consistent logo usage rules.
+- Use approved watermark assets only.
+- If an institutional watermark is needed on appropriate documents, apply it without reducing document readability.
+- Do not add watermarks over photographs in ways that damage the original image.
+
+---
+
+# 11. PERFORMANCE AND RELIABILITY
+
+The website must be fast, including on ordinary mobile devices and slower connections.
+
+Optimize:
+- Image sizes
+- Image formats
+- Responsive image delivery
+- Font loading
+- JavaScript bundles
+- Server rendering
+- Database queries
+- Caching
+- Route loading
+- Animation performance
+- Third-party scripts
+- API response times
+
+Use:
+- Lazy loading where appropriate
+- Responsive image sizes
+- Optimized fonts
+- Code splitting
+- Server components where appropriate
+- Efficient database access
+- Proper caching and invalidation
+- Skeleton loading states
+- Error boundaries
+- Graceful fallbacks
+
+Avoid loading large animation libraries or unnecessary scripts on every page.
+
+Aim for excellent Core Web Vitals and Lighthouse results.
+
+Measure performance before and after implementation.
+
+Do not claim a performance improvement without measurements.
+
+---
+
+# 12. SEO, ACCESSIBILITY, AND RESPONSIVE DESIGN
+
+Implement:
+- Proper page titles
+- Meta descriptions
+- Canonical URLs
+- Open Graph metadata
+- Social sharing images
+- XML sitemap
+- Robots configuration
+- Structured data where appropriate
+- Search-friendly page URLs
+- Redirects for changed URLs
+- Accessible forms
+- Semantic HTML
+- Keyboard navigation
+- Visible focus indicators
+- Proper color contrast
+- Alt text
+- Screen-reader labels
+
+The website must work correctly on:
+- Desktop
+- Laptop
+- Tablet
+- Mobile phones
+
+Test the actual layouts at common screen widths.
+
+Do not treat mobile responsiveness as an afterthought.
+
+---
+
+# 13. INTEGRATION CENTRE
+
+Create a centralized integration framework in the CMS.
+
+Potential integrations:
+- Gmail / Google Workspace
+- WhatsApp Business Platform through an official provider
+- Google Calendar
+- Webhooks
+- Custom APIs
+- Analytics
+- Cloudflare service monitoring
+
+Requirements:
+- Secure credential storage
+- OAuth where appropriate
+- Permission-scoped access
+- Test connection
+- Enable/disable controls
+- Error logs
+- Activity logs
+- Retry handling
+- Webhook verification
+- Connection status
+
+Never store Gmail passwords or expose API secrets in frontend code.
+
+Do not pretend an integration is connected when credentials or authorization are missing.
+
+Build the framework and configuration interfaces first. Activate real integrations only when the institution supplies valid credentials and authorizes access.
+
+---
+
+# 14. SECURITY HARDENING
+
+Perform a complete security review.
+
+Pay special attention to the risks identified in the forensic audit.
+
+Requirements:
+
+1. Remove committed plaintext passwords and rotate compromised credentials.
+2. Remove all development fallback authentication secrets.
+3. Fail securely when required secrets are missing.
+4. Protect public write endpoints with appropriate rate limiting.
+5. Use a reliable shared rate-limiting approach suitable for the deployment environment.
+6. Validate all incoming data with schemas.
+7. Protect against SQL injection.
+8. Protect against cross-site scripting.
+9. Implement CSRF/origin protections where applicable.
+10. Add an appropriate Content Security Policy.
+11. Use secure HTTP headers.
+12. Restrict file uploads.
+13. Prevent unauthorized document access.
+14. Prevent insecure direct object references.
+15. Prevent privilege escalation.
+16. Protect administrative routes and APIs.
+17. Protect student data from cross-account access.
+18. Record sensitive administrative actions.
+19. Avoid exposing personal information in logs.
+20. Avoid production query logging that could expose sensitive data.
+21. Protect exports and report downloads.
+22. Review dependency vulnerabilities.
+23. Verify environment variable handling.
+24. Document backups and recovery.
+
+Perform security tests against:
+- Anonymous access
+- Student access
+- Teacher access
+- Content Editor access
+- Accounts access
+- Examination Controller access
+- Principal access
+- Super Admin access
+
+Test both allowed and forbidden operations.
+
+Never claim that the system is completely secure. Document what was tested and any remaining limitations.
+
+---
+
+# 15. STUDENT APPLICATION AND ONLINE SERVICES
+
+A prospective student must be able to apply through the public website.
+
+Create a clean, accessible, professional application process.
+
+Include:
+- Program selection
+- Personal information
+- Contact information
+- Academic qualifications
+- Required documents
+- Consent and declaration
+- Form validation
+- Submission confirmation
+- Unique application reference
+- Application tracking
+
+The applicant must be able to see the status of their application using a secure process.
+
+Do not expose private applicant data through public endpoints.
+
+Administrators must be able to process applications from the CMS.
+
+Provide appropriate confirmation and notification mechanisms.
+
+---
+
+# 16. NOTIFICATIONS AND COMMUNICATION
+
+Create a centralized notification system.
+
+Support:
+- In-app notifications
+- Admission status updates
+- Student request updates
+- Academic announcements
+- Examination notices
+- Fee reminders
+- Document availability
+- Important institutional announcements
+
+Allow notification targeting by:
+- Individual student
+- Program
+- Semester
+- Section
+- Staff role
+- General student audience
+- All authorized users
+
+Keep an audit record of important notifications.
+
+Email and WhatsApp delivery must only be activated through configured and authorized integrations.
+
+---
+
+# 17. DOCUMENTS, REPORTS, AND PDF GENERATION
+
+Create a reliable document system for authorized users.
+
+Potential documents:
+- Admission letters
+- Student cards
+- Fee challans
+- Payment receipts
+- Transcripts
+- Result cards
+- Certificates
+- Examination reports
+- Attendance reports
+- Academic reports
+- Institutional notices
+
+Use professional PineHills document branding.
+
+Use the official logo and appropriate watermark where approved.
+
+Documents must be generated from real database records.
+
+Protect private documents with authorization checks.
+
+Do not use public, guessable file URLs for confidential student documents.
+
+---
+
+# 18. CODE QUALITY AND PROJECT STRUCTURE
+
+Reorganize the application into a clear and maintainable structure.
+
+Use clear separation between:
+- Public website
+- CMS
+- Student portal
+- Staff portals
+- Authentication
+- Authorization
+- Database access
+- Domain services
+- APIs
+- Media
+- Notifications
+- Integrations
+- Shared UI components
+- Validation schemas
+- Configuration
+- Tests
+
+Avoid:
+- Giant components
+- Duplicated logic
+- Unnecessary dependencies
+- Inconsistent API patterns
+- Hardcoded institutional content throughout the code
+- Hardcoded secrets
+- Uncontrolled database access
+- Unclear permission checks
+- Dead code
+- Broken imports
+- Unused components
+
+Use consistent naming, error handling, logging, and type safety.
+
+Do not rewrite stable components just for the sake of rewriting them.
+
+---
+
+# 19. REQUIRED TESTING AND ACCEPTANCE
+
+Do not finish after the code compiles.
+
+Run actual tests.
+
+### Public website
+- Every public route loads.
+- Navigation works.
+- Every important link works.
+- Hero image is preserved.
+- Images load.
+- Forms validate.
+- Application submission works.
+- News and program pages work.
+- Footer links work.
+- Mobile layouts work.
+
+### CMS
+- Super Admin login works.
+- Every module loads.
+- Content can be created and edited.
+- Content can be published and unpublished.
+- Navigation changes appear on the website.
+- Popups can be scheduled.
+- Media upload and delivery work.
+- Admission applications can be processed.
+- Student requests can be reviewed.
+- Permissions are enforced.
+- Audit logs are generated.
+
+### Student portal
+- Student login works.
+- Only the student's own data is visible.
+- Subject requests can be submitted.
+- Request status can be tracked.
+- Documents are accessible only to authorized users.
+- Results and attendance display only when verified records exist.
+
+### Staff portals
+- Teachers only access assigned classes and subjects.
+- Examination Controller permissions work.
+- Accounts permissions work.
+- Principal and management access is restricted correctly.
+- Super Admin has the appropriate system access.
+
+### Security
+- Anonymous users cannot access protected resources.
+- Students cannot access other students' records.
+- Teachers cannot access unauthorized classes.
+- Content Editors cannot perform Super Admin operations.
+- API authorization is verified independently of the UI.
+- Rate limiting works.
+- Secrets are not exposed.
+- Upload validation works.
+
+### Data
+- Backups are verified.
+- Migrations are repeatable.
+- Existing records remain intact.
+- Record counts and relationships are reconciled.
+- Rollback is documented.
+
+### Performance
+- Measure Lighthouse.
+- Measure Core Web Vitals where possible.
+- Check large assets.
+- Check slow database queries.
+- Check console errors.
+- Check failed network requests.
+
+Provide a final test report with actual results, not assumptions.
+
+---
+
+# 20. DEVELOPER HANDOVER DOCUMENTATION
+
+The next developer must be able to take over the project without depending on you.
+
+Create clear documentation covering:
+
+1. Project overview
+2. System architecture
+3. Repository structure
+4. Technology stack
+5. Local development setup
+6. Installation instructions
+7. Environment variable reference
+8. Database schema
+9. Database migrations
+10. Backup and restore
+11. Deployment process
+12. Cloudflare Workers/OpenNext configuration
+13. DNS and subdomain configuration
+14. R2 media storage
+15. Authentication
+16. Role and permission matrix
+17. API documentation
+18. CMS user guide
+19. Student portal user guide
+20. Teacher portal user guide
+21. Examination Controller guide
+22. Accounts and management guide
+23. Integration configuration
+24. Seasonal theme configuration
+25. Testing instructions
+26. Security procedures
+27. Troubleshooting
+28. Known limitations
+29. Rollback procedure
+30. Future development roadmap
+
+Include architecture diagrams where useful.
+
+Include sample environment variable names and explanations, but NEVER include actual secret values.
+
+Do not commit:
+- Production `.env` files
+- Passwords
+- Database credentials
+- API keys
+- Private keys
+- Authentication secrets
+- Real student personal data
+
+---
+
+# 21. EXECUTION STRATEGY — WORK END TO END
+
+I want you to complete as much of this transformation as technically possible in one continuous execution.
+
+Do not stop after writing a plan.
+
+Do not stop after making a beautiful homepage.
+
+Do not stop after creating dashboard mockups.
+
+Build real functionality connected to the appropriate data layer.
+
+However, do not sacrifice institutional data or production security to meet a deadline.
+
+Execute in this order:
+
+### PHASE 1 — DISCOVERY AND SAFETY
+- Inspect the real repository.
+- Confirm current production differences.
+- Inventory assets and data.
+- Identify databases and integrations.
+- Create a safe branch.
+- Verify backups and restoration.
+- Identify credentials and access that are missing.
+
+### PHASE 2 — ARCHITECTURE AND FOUNDATION
+- Establish the application structure.
+- Resolve database configuration.
+- Establish migration discipline.
+- Implement centralized authentication and permissions.
+- Establish shared UI and design foundations.
+- Establish media architecture.
+
+### PHASE 3 — PUBLIC WEBSITE
+- Rebuild the homepage.
+- Preserve the existing hero image.
+- Rebuild all public sections and routes.
+- Improve navigation and footer.
+- Implement responsive design.
+- Implement SEO and accessibility.
+
+### PHASE 4 — COMPLETE CMS
+- Implement dashboard.
+- Implement website content manager.
+- Implement navigation manager.
+- Implement media library.
+- Implement admissions management.
+- Implement popup and announcement manager.
+- Implement seasonal themes.
+- Implement settings and activity logs.
+
+### PHASE 5 — PORTALS AND INSTITUTIONAL WORKFLOWS
+- Implement student portal.
+- Implement subject request system.
+- Implement teacher portal.
+- Implement examination workflows.
+- Implement accounts features.
+- Implement management oversight.
+- Connect existing institutional functionality where safe.
+
+### PHASE 6 — SECURITY, PERFORMANCE, AND TESTING
+- Harden authentication and APIs.
+- Test permissions.
+- Verify uploads.
+- Test migration and backups.
+- Optimize performance.
+- Test mobile layouts.
+- Resolve build and runtime errors.
+
+### PHASE 7 — DOCUMENTATION AND HANDOVER
+- Produce complete documentation.
+- Record remaining work.
+- Prepare deployment instructions.
+- Provide final verification report.
+
+If a phase depends on missing access or credentials, continue with independent work that can safely be completed. Clearly identify the blocked work and ask for the specific access required.
+
+---
+
+# 22. CREDENTIALS AND ACCESS — ASK ME WHEN REQUIRED
+
+Do not invent database credentials, API keys, passwords, tokens, or configuration values.
+
+If you need access to:
+- Neon PostgreSQL
+- Cloudflare account
+- Cloudflare Workers
+- Cloudflare R2
+- Cloudflare KV
+- GitHub repository
+- Vercel
+- Google OAuth
+- Gmail / Google Workspace
+- WhatsApp Business
+- Any other external service
+
+Tell me exactly:
+1. Which service is required?
+2. Why is it required?
+3. Which permission is needed?
+4. Where should I provide the credential securely?
+5. How will it be used?
+
+Prefer a secure environment-variable manager or the relevant provider's secret-management interface.
+
+Never print credentials in logs, commit them to Git, place them in frontend code, or ask me to paste production secrets into public files.
+
+Use least-privilege access.
+
+Do not make production database changes until backup and rollback are verified.
+
+---
+
+# 23. DEPLOYMENT RULES
+
+Do not deploy untested breaking changes directly to production.
+
+Use a preview or staging deployment.
+
+Verify:
+- Production environment configuration
+- Database connectivity
+- Authentication
+- Media storage
+- Public routes
+- Protected routes
+- API behavior
+- Mobile experience
+- Security headers
+- Domain and subdomain routing
+
+Preserve the existing production deployment until the new version is verified.
+
+Perform cutover only after successful testing and a verified rollback plan.
+
+Do not delete old applications, databases, or storage until their data and functionality have been safely migrated and signed off.
+
+---
+
+# 24. FINAL DELIVERY REQUIREMENTS
+
+At completion, provide a factual report containing:
+
+### A. What was rebuilt
+List all completed public pages and sections.
+
+### B. What was implemented
+List all working CMS modules, portals, workflows, and integrations.
+
+### C. Preservation verification
+Confirm:
+- Existing hero image preserved
+- Existing institutional photographs preserved
+- Logo and branding preserved
+- Existing data preserved
+- Database migration results verified
+- Existing working features retained or replaced with tested equivalents
+
+### D. Security report
+List security improvements, tests performed, and unresolved risks.
+
+### E. Performance report
+Include measured results and relevant comparisons.
+
+### F. Testing report
+List passing tests, failing tests, and anything not tested.
+
+### G. Deployment report
+State whether the project is deployed, where it is deployed, and whether production was changed.
+
+### H. Credentials still required
+List any missing access and explain why it is needed.
+
+### I. Documentation
+List every handover document created.
+
+### J. Remaining work
+Clearly separate:
+- Completed
+- Partially completed
+- Blocked
+- Not started
+
+Never label a mockup, placeholder, disconnected form, or nonfunctional dashboard as complete.
+
+---
+
+# FINAL INSTRUCTION
+
+Build PineHills into a genuinely premium, professional, secure, and powerful institutional digital platform.
+
+Preserve the existing institutional identity, original photographs, original hero image, official logo, and all real data.
+
+Give the public website a beautiful and distinctive experience.
+
+Give administrators complete practical control through the CMS.
+
+Give students a useful portal where they can apply, access their information, request subjects, submit academic and administrative requests, and track their progress.
+
+Give teachers, examination staff, accounts, and management the tools they actually need.
+
+Make the platform fast, responsive, accessible, maintainable, and secure.
+
+**Do not sacrifice data integrity, security, or working functionality for visual appearance or speed of implementation.**
+
+Start by inspecting the real repository and current production configuration. Then execute the work systematically, continuously, and thoroughly.
+
+If something essential is missing, ask me specifically for it. Do not guess, fake, or silently bypass it.
+
+The final result must be a real working PineHills platform, not just an attractive frontend demonstration.

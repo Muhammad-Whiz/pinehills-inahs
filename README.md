@@ -10,6 +10,14 @@
 
 </div>
 
+<div align="center">
+
+### Live demo
+
+**[Open the live site here](https://pinehills-inahs.vercel.app)**
+
+</div>
+
 ## About
 
 The Pine Hills INAHS institutional platform: a MapLibre-based intel map with district polygons and settlement registers, verified officeholder and tenure registers, accountability chains, employment observatory and a machine-generated public audit. Data-first design: every row carries sources and retrieval dates; missing values are stored as unknown — never estimated.

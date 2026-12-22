@@ -1,52 +1,81 @@
-# CIVITAS — Northern Pakistan Intelligence, Development & Public Service Initiative
+<div align="center">
 
-Evidence-based intelligence platform for **Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu & Kashmir**.
+<img src="assets/banner.svg" alt="Pine Hills INAHS Platform" width="100%" />
 
-Every figure carries a source, a reference year and a confidence level. What is unknown is labelled unknown — never invented.
+# Pine Hills INAHS Platform
 
-## Modules
+> Institutional intelligence platform — intel map, registers and public accountability
 
-| Module | What it does |
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js) ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178c6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=for-the-badge&logo=vercel)
+
+</div>
+
+## About
+
+The Pine Hills INAHS institutional platform: a MapLibre-based intel map with district polygons and settlement registers, verified officeholder and tenure registers, accountability chains, employment observatory and a machine-generated public audit. Data-first design: every row carries sources and retrieval dates; missing values are stored as unknown — never estimated.
+
+## Features
+
+- Live intel map (60 district polygons, 494 settlement points)
+- Verified political registers with sources + retrieval dates
+- Accountability chain: PROMISE → DOCUMENT → BUDGET → RESULT
+- Employment observatory & forecast engine
+- Machine-generated audit endpoint (/api/civitas/audit)
+- Zero-fabrication data policy enforced by design
+
+## Tech stack
+
+| Layer | Technology |
 |---|---|
-| **Overview** | Regional baseline: 3 administrations, 45.63M people, verified political status |
-| **Live Map** | 60 district polygons (UN OCHA HDX COD-AB) · 158 settlements · election layer · infra landmarks |
-| **Politics** | ECP-sourced electoral dossiers: KP 2024 (PTI 93/115, Governor's Rule), AJK 2026 (PML(N) 31/53), GB 2020 (PTI 22/33) · accountability chain PROMISE → VERIFIED RESULT |
-| **Party Growth** | Data-driven win-people planner: district opportunity index (published formula), 12 organising plays with KPIs, district playbooks, ethics floor |
-| **Cities** | 158-settlement register: Wikidata coordinates, published populations with years, point-in-polygon district join |
-| **Districts** | 60 district profiles: census series 1981→2023, literacy, growth, boundaries |
-| **Infrastructure** | Assets & budgets: functional-output scoring, allocation ≠ expenditure rules |
-| **Plans** | 6-month and 5-year programmes with scenarios |
-| **Research** | 2,000-task master register across workstreams |
-| **AI Analyst** | Answers strictly from the dataset |
-| **Audit** | Machine-generated live audit: coverage, data integrity, methodology compliance, findings |
-| **Documents** | Source PDFs & registers (founder research pack, task registers, core dataset) |
+| Framework | Next.js 16 · TypeScript · MapLibre GL · Tailwind CSS · shadcn/ui |
+| Language | TypeScript (strict) |
+| Styling | Tailwind CSS |
+| Hosting | Vercel |
 
-## Data sources
+## Getting started
 
-- **Boundaries**: UN OCHA HDX COD-AB (adm3), retrieved 2026-12-17
-- **Census**: PBS 2023 + GB P&D 2023 + AJK 2017 (user core dataset)
-- **Elections**: ECP gazette results via live retrieval (KP 2024, GB 2020, AJK 2021 & 2026)
-- **Settlements**: Wikidata SPARQL (P625 coordinates, P1082 population with point-in-time qualifiers)
-- **District join**: point-in-polygon against HDX COD-AB polygons
+```bash
+# clone
+git clone https://github.com/Muhammad-Whiz/pinehills-inahs.git
+cd pinehills-inahs
 
-## Honesty contract
+# install
+npm install
 
-1. Every percentage states denominator, year, method
-2. Allocations never presented as expenditure
-3. Proposed projects never presented as completed
-4. Modelled estimates labelled as estimates
-5. Missing data reported as missing — never filled with guesses
-6. AI outputs cite sources, separate fact from inference
+# run the dev server
+npm run dev
 
-## Stack
+# production build
+npm run build
+```
 
-Next.js 16 (App Router) · TypeScript · Tailwind 4 · shadcn/ui · inline SVG GeoJSON map (no external tile dependency)
+## Environment
 
-## Integrity
+No real credentials are stored in this repository. If the app needs environment
+variables, copy `.env.example` (placeholders only) and fill in your own values:
 
-- Append-only git history (no force pushes, ever)
-- Credentials never committed (`~/.civitas-credentials/` vault holds tokens outside the repo)
-- Scheduled improvement cycle every 57 minutes: settlement expansion, electoral verification, UI hardening, audit refresh
+```bash
+cp .env.example .env   # if provided
+```
+
+## Project structure
+
+```
+pinehills-inahs/
+├── src/            # application source (Next.js App Router)
+├── public/         # static assets
+├── package.json
+└── README.md
+```
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ---
-Data window: 1 Jan 1998 → 17 Dec 2026 · Political status as of 17 Dec 2026
+
+<div align="center">
+
+Built by **[Muhammad Hammad](https://github.com/Muhammad-Whiz)** · Islamabad / Abbottabad, Pakistan
+
+</div>
